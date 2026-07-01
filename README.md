@@ -1,4 +1,4 @@
-Absolutely, Prajwal! Here's a **clean, professional GitHub-ready summary** for your **AI Resume Analyzer** project:
+
 
 ---
 
